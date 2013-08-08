@@ -14,9 +14,9 @@
 
 ***
 
-###[KLOUT](http://klout.com/)###
+###[Klout](http://klout.com/)###
 
 
 ***
 
-###TWEETCLOUD###
+###[TweetCloud](http://tweetcloud.icodeforlove.com/)###
