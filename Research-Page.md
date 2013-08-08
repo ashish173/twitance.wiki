@@ -24,9 +24,6 @@
 ***
 
 ###Links###  
-
-
-***
+* http://socialmediatoday.com/node/111483
 
 **feel free to add links here and also sub sections if required**
-
