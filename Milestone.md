@@ -1,2 +1,2 @@
-![Main milestone of the project](https://www.dropbox.com/sh/6sp4dqbzh9h7u3x/jw215vT63Q/twit1.png)#Twitance is all about following points#
+![Main milestone of the project](http://postimg.org/image/dy90bil41/)#Twitance is all about following points#
 * Twitance is all about the influences of a retweet if someone do it,whether he/she is your followers or not
