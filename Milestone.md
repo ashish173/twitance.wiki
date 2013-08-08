@@ -12,7 +12,3 @@ Twitance is all about the influences of a retweet if someone do it,whether he/sh
 
 **Influence over time**
 ![timeline](http://s20.postimg.org/7oiinz9jh/Selection_005.png)
-
-* we will go through the all retweeter's account and follow the tweet until we don't reach the end 
-  1. we will show **heaviest** chain among the chains.
-  2. We will also show **longest** chain among the chains.
