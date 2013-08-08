@@ -9,7 +9,8 @@
 * Most mentions of a handle.
 * A list of contributors i.e. nothing but presence in tweets directly or indirectly.
 * What it does not do is what happened to the tweets i tweeted, i.e. who retweeted my tweet.
-* Who RT's my tweets **most**.  
+* It also gives me no idea who RT's my tweets **most**.
+* In a nutshell its functioning is only limited to the users account, and does no in depth analysis of RT's.  
 
 ***
 
