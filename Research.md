@@ -62,6 +62,7 @@ C) [**TWIST**] (http://twist.flaptor.com/)
 D) [**TWITTURLY**] (http://twitturly.com/) 
 
   * It just keep track of **popular URLs** on the twitter
+  * It is similar to Digg.
 
 
 E) [**TWEETSTATS**] (http://tweetstats.com/) 
