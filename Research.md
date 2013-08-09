@@ -28,7 +28,7 @@
 
 ***
 
-A) TWITALYZER
+A) [GitHub](http://github.com)TWITALYZER
   1. its checks the rate of tweeting, means it just check the interval between the tweeters.
   2. influence score on the basis of popularity
    don't know how they are finding the popularity of the user.
