@@ -28,7 +28,7 @@
 
 ***
 
-A) [TWITALYZER](http://twitalyzer.com/5/index.asp)
+A) [**TWITALYZER**](http://twitalyzer.com/5/index.asp)
   1. its checks the rate of tweeting, means it just check the interval between the tweeters.
   2. influence score on the basis of popularity
    don't know how they are finding the popularity of the user.
@@ -37,17 +37,17 @@ A) [TWITALYZER](http://twitalyzer.com/5/index.asp)
   5. They are also searching for how many times one is cited in tweets.
 
 
-B) **[MICROPLAZA] (http://microplaza.com/) **
+B) [**MICROPLAZA**] (http://microplaza.com/)
 
  1. it is just a self/personal miconews agency
  2  It is justs the check the user account for the ** links and tweets shared ** by the user and shared by
     the people which he/she follows ,in last it aggregates the result and shows them in graphically
 
 
-C)  ** [TWIST] (http://twist.flaptor.com/) **
+C)  [**TWIST**] (http://twist.flaptor.com/) 
 
  1. It offers trends on the twitter 
-    on the basis of ** keywords and hashtag ** (product) mention in the tweets which have been tweeted by  
+    on the basis of **keywords and hashtag** (product) mention in the tweets which have been tweeted by  
     the Twitter users
 
  2. It also gives u information about the keywords which were in trend last months/weeks.
@@ -55,28 +55,28 @@ C)  ** [TWIST] (http://twist.flaptor.com/) **
  3. Close enough to **Google Trend**
 
 
-D) **[TWITTURLY] (http://twitturly.com/) **
+D) [**TWITTURLY**] (http://twitturly.com/) 
 
- 1) It just keep track of ** popular URLs ** on the twitter
+ 1) It just keep track of **popular URLs** on the twitter
 
 
-E) ** [TWEETSTATS] (http://tweetstats.com/) **
- 1. It shows ** aggreagte daily total tweets ** by day.
- 2. it also shows tweet by hour,by week ,activity on last month of a user
+E) [**TWEETSTATS**] (http://tweetstats.com/) 
+ 1. It shows **aggregate daily total tweets** by day.
+ 2. it also shows tweet by hour,by week ,activity on last month of a user.
  3. shows whom u have replied . 
- 4. it also allows you to see the ** popular words ** you used in the tweets
+ 4. it also allows you to see the **popular words** you used in the tweets.
 
 
-**F) [TWITTERFRIENDS] (http://twitter-friends.com/) **
+F) [**TWITTERFRIENDS**] (http://twitter-friends.com/)
 
  * focus on the **conversation and information** aspects of two users
 
  * two key metrics are 
-  __a) conversational Quotient(CQ)
-    b) link Quotient(LQ)__
+  __a) conversational Quotient(CQ)__
+  __b) link Quotient(LQ)__
 
-## CQ measures how many tweets you replied
-## LQ measures how many tweets contained links
+  **CQ measures how many tweets you replied**
+  **LQ measures how many tweets contained links**
  
  on the basis of **LQ** and **CQ** it shows the result.
  it retweet quotient ,follow cost etc.
