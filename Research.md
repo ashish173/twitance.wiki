@@ -78,29 +78,29 @@ E) ** [TWEETSTATS] (http://tweetstats.com/) **
 ## CQ measures how many tweets you replied
 ## LQ measures how many tweets contained links
  
- on the basis of **LQ** and **CQ** it shows the result
- 1 retweet quotient ,follow cost etc.
+ on the basis of **LQ** and **CQ** it shows the result.
+ it retweet quotient ,follow cost etc.
 
 
-G)**THUMMIT QUICKRATE**
+G) **THUMMIT QUICKRATE**
 
  based on sentiment analysis
-*topics(actor,country,sports etc)
+ *topics(actor,country,sports etc)
  then combine topics with the twitter conversations.
 
- then find out the ** positive,neutral or negative points on the twitter updates. **
+ then find out the **positive,neutral or negative points on the twitter updates.**
 
 
 
 
-H)**[TWEETEFFECT](http://www.tweeteffect.com/)**
+H)[**TWEETEFFECT**](http://www.tweeteffect.com/)
 
-  * It just show the tweet timeline with your **gain/lose followers ** timeline to determine which tweet  
+  * It just show the tweet timeline with your **gain/lose followers** timeline to determine which tweet  
      makes.
      you lost/gain followers
-  * It analyze the latest 200 tweets and highlights tweets with your __losing or gaining followers. __
+  * It analyze the latest 200 tweets and highlights tweets with your _losing or gaining followers._
 
-###Links###  
+###Links  
 * http://socialmediatoday.com/node/111483
 
 **feel free to add links here and also sub sections if required**
