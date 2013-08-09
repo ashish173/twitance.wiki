@@ -24,9 +24,13 @@
   -Amplification includes the likes,retweets and comments.
   -Network Impact reflects the  the computed influence value of a person's engaged audience.
 
-###[TweetCloud](http://tweetcloud.icodeforlove.com/)###
+#####[TweetCloud](http://tweetcloud.icodeforlove.com/)###
 
 ***
+
+***
+###Followings are some other twitter analytic tools, everyone has its own way for analysis of tweeter account 
+  **But our idea is totally different from all of these.**
 
 A) [**TWITALYZER**](http://twitalyzer.com/5/index.asp)
   1. its checks the rate of tweeting, means it just check the interval between the tweeters.
@@ -72,11 +76,13 @@ F) [**TWITTERFRIENDS**] (http://twitter-friends.com/)
  * focus on the **conversation and information** aspects of two users
 
  * two key metrics are 
-  __a) conversational Quotient(CQ)
-    b) link Quotient(LQ)__
+   * a) **conversational Quotient(CQ)**
 
-## CQ measures how many tweets you replied
-## LQ measures how many tweets contained links
+   * b) **link Quotient(LQ)**
+
+  **CQ measures how many tweets you replied** 
+
+  **LQ measures how many tweets contained links**
  
  on the basis of **LQ** and **CQ** it shows the result.
  it retweet quotient ,follow cost etc.
