@@ -28,6 +28,76 @@
 
 ***
 
+A) TWITALYZER
+  1. its checks the rate of tweeting, means it just check the interval between the tweeters.
+  2. influence score on the basis of popularity
+   don't know how they are finding the popularity of the user.
+  3. dont know signal  to noise ratio
+  4. they are also analyzing the account whether they are retweeting or passing.
+  5. They are also searching for how many times one is cited in tweets.
+
+
+B)MICROPLAZA
+
+ 1. it is just a self/personal miconews agency
+ 2  It is justs the check the user account for the links and tweets shared by the user and shared by
+    the people which he/she follows ,in last it aggregates the result and shows them in graphically
+
+
+C) TWIST
+
+ 1. It offers trends on the twitter 
+    on the basis of **keywords and hashtag** (product) mention in the tweets which have been tweeted by the Twitter users
+
+ 2. It also gives u information about the keywords which were in trend last months/weeks.
+
+ 3. Close enough to **Google Trend**
+
+
+D) TWITTURLY
+
+ 1) It just keep track of popular URLs on the twitter
+
+
+E) TWEETSTATS
+ 1. It shows aggreagte daily total tweets by day
+ 2. it also shows tweet by hour,by week ,activity on last month of a user
+ 3. shows whom u have relpied 
+ 4. it also allows you to see the popular words you used in the tweets
+
+
+F) TWITTERFRIENDS
+
+ 1 focus on the conversation and information aspects of two users
+
+ 2 two key metrics are 
+  a) conversational Quotient(CQ)
+  b) link Quotient(LQ)
+
+ CQ measures how many tweets you replied
+ LQ measures how many tweets contained links
+ 
+ on the basis of **LQ** and **CQ** it shows the result
+ 1 retweet quotient ,follow cost etc.
+
+
+G)THUMMIT QUICKRATE
+
+ based on sentiment analysis
+ topics(actor,country,sports etc)
+ then combine topics with the twitter converations
+
+ then find out the positive,neutral or negative points on the twitter updates
+
+
+
+
+H)TWEETEFFECT
+
+  1) It just show the tweet timeline with your gain/lose followers timeline to determine which tweet makes
+     you lost/gain followers
+  2) it analyze the latest 200 tweets and highlights tweets with your losing or gaining followers. 
+
 ###Links###  
 * http://socialmediatoday.com/node/111483
 
