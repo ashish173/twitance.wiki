@@ -108,5 +108,5 @@ H)[**TWEETEFFECT**](http://www.tweeteffect.com/)
 
 ###Links  
 * http://socialmediatoday.com/node/111483
-
+* [Twitter User API] (https://dev.twitter.com/docs/platform-objects/users)
 **feel free to add links here and also sub sections if required**
