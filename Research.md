@@ -72,11 +72,11 @@ F) [**TWITTERFRIENDS**] (http://twitter-friends.com/)
  * focus on the **conversation and information** aspects of two users
 
  * two key metrics are 
-  __a) conversational Quotient(CQ)__
-  __b) link Quotient(LQ)__
+  __a) conversational Quotient(CQ)
+    b) link Quotient(LQ)__
 
-  **CQ measures how many tweets you replied**
-  **LQ measures how many tweets contained links**
+## CQ measures how many tweets you replied
+## LQ measures how many tweets contained links
  
  on the basis of **LQ** and **CQ** it shows the result.
  it retweet quotient ,follow cost etc.
