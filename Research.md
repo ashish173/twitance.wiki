@@ -20,9 +20,9 @@
  following count, follower count, retweets, list memberships, how many spam/dead accounts are following
  you, how influential the people who retweet you are and unique mentions.
 * Klout scores are supplemented with  **true reach,amplification** and **network impact**.
-  *True Reach covering the user's engaged audience who actively engage in user's acts.
-  *Amplification includes the likes,retweets and comments.
-  *Network Impact reflects the  the computed influence value of a person's engaged audience.
+  * True Reach covering the user's engaged audience who actively engage in user's acts.
+  * Amplification includes the likes,retweets and comments.
+  * Network Impact reflects the  the computed influence value of a person's engaged audience.
 
 #####[TweetCloud](http://tweetcloud.icodeforlove.com/)###
 
