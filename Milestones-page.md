@@ -1,4 +1,4 @@
-**With __Twitance__ our main aim is to finally be able to show analytics of a particular tweet such that based on that analysis twitter user can have a fair idea of their reach through tweets.**
+**With __Twitance__ our main aim is to finally be able to show analytics of a particular tweet such that based on that analysis twitter user can get a fair idea of their reach through tweets.**
 
 ##Our Main idea has these many components:- ##
   1. First a **Graph(a pictorial representation)** that will show the reach and chains as shown in the 
