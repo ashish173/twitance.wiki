@@ -1,5 +1,3 @@
-#BASIC IDEAS PAGE#
-
 
 
 
