@@ -1,6 +1,6 @@
-###Twitance is basically a twitter analytics tool that will help users(brands etc.) to get a more in depth understanding of their reach through their tweets.###
+**Twitance is basically a twitter analytics tool that will help users(brands etc.) to get a more in depth understanding of their reach through their tweets.**
 
-###Products like tweetreach and Klout also do twitter analytics but they don't basically tell the user which audience is more responding and engaging with them.###
+**Products like tweetreach and Klout also do twitter analytics but they don't basically tell the user which audience is more responding and engaging with them.**
 
 ###What twitter user would love to know is that which user's RT earned his tweet more audience and finally greater reach.###
 
