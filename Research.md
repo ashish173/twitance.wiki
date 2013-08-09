@@ -28,7 +28,7 @@
 
 ***
 
-A) [GitHub](http://github.com)TWITALYZER
+A) [TWITALYZER](http://twitalyzer.com/5/index.asp)
   1. its checks the rate of tweeting, means it just check the interval between the tweeters.
   2. influence score on the basis of popularity
    don't know how they are finding the popularity of the user.
@@ -37,36 +37,37 @@ A) [GitHub](http://github.com)TWITALYZER
   5. They are also searching for how many times one is cited in tweets.
 
 
-B)MICROPLAZA
+B)[MICROPLAZA] (http://microplaza.com/)
 
  1. it is just a self/personal miconews agency
  2  It is justs the check the user account for the links and tweets shared by the user and shared by
     the people which he/she follows ,in last it aggregates the result and shows them in graphically
 
 
-C) TWIST
+C) [TWIST] (http://twist.flaptor.com/)
 
  1. It offers trends on the twitter 
-    on the basis of **keywords and hashtag** (product) mention in the tweets which have been tweeted by the Twitter users
+    on the basis of **keywords and hashtag** (product) mention in the tweets which have been tweeted by the    
+    Twitter users
 
  2. It also gives u information about the keywords which were in trend last months/weeks.
 
  3. Close enough to **Google Trend**
 
 
-D) TWITTURLY
+D) [TWITTURLY] (http://twitturly.com/)
 
  1) It just keep track of popular URLs on the twitter
 
 
-E) TWEETSTATS
+E) [TWEETSTATS] (http://tweetstats.com/)
  1. It shows aggreagte daily total tweets by day
  2. it also shows tweet by hour,by week ,activity on last month of a user
  3. shows whom u have relpied 
  4. it also allows you to see the popular words you used in the tweets
 
 
-F) TWITTERFRIENDS
+F) [TWITTERFRIENDS] (http://twitter-friends.com/)
 
  1 focus on the conversation and information aspects of two users
 
@@ -92,7 +93,7 @@ G)THUMMIT QUICKRATE
 
 
 
-H)TWEETEFFECT
+H)[TWEETEFFECT](http://www.tweeteffect.com/)
 
   1) It just show the tweet timeline with your gain/lose followers timeline to determine which tweet makes
      you lost/gain followers
