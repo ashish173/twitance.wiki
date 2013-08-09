@@ -11,10 +11,10 @@
      group wise. **(Future functionality)**
 
 ##1. Graph##
-![Main milestone of the project](http://s20.postimg.org/m7u934s25/twit5.png)
+![Graph](http://s20.postimg.org/m7u934s25/twit5.png)
 
 ##2. Reach over time##
-![timeline](http://s20.postimg.org/d8zlccxsd/twit3.png)
+![Timeline](http://s20.postimg.org/d8zlccxsd/twit3.png)
 
 ##3. Influencers and other stats##
 ![Influencers and other stats](http://s20.postimg.org/b5p64oxzh/twit4.png)
