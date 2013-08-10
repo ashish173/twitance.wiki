@@ -31,7 +31,9 @@
 * we can make the limits on how many words we want to be in our cloud.
 * it contain a time-line span by which we can generate cloud of only those tweets which lies b/w the given time-span.
 * we can tweet our generated cloud by which we can identify the people we mention the most during our tweets.
-**personal experience**
+* it only count the words.and shows most used word accordingly how many times its been used.
+* for example (http://twitpic.com/d7knzt).
+  * in this given link we get this cloud in which we can see easily the word **DUDE** is most used becouse its font size is bigger than other words.
 
 ***
 ###[VOCUS](http://www.vocus.com/)
