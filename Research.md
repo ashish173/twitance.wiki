@@ -29,6 +29,7 @@
 ***
 
 ***
+###[VOCUS](http://www.vocus.com/)
 ###Followings are some other twitter analytic tools, everyone has its own way for analysis of tweeter account 
   **But our idea is totally different from all of these.**
 
@@ -116,3 +117,4 @@ I)[**GEOTWITTEROUS**](http://ouseful.open.ac.uk/geotwitterous/)
 * best of all [TWITTER API] (https://dev.twitter.com/docs/api/1.1)
 
 **feel free to add links here and also sub sections if required**
+http://www.vocus.com/blog/new-twitter-analytics-walkthrough/
