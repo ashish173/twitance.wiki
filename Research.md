@@ -28,9 +28,10 @@
 
 ***
 * tweetcloud is a service use to generate a cloud of  most uses words within your tweets.
-* Its basically show the top 20 most used words in your tweets.
+* we can make the limits on how many words we want to be in our cloud.
 * it contain a time-line span by which we can generate cloud of only those tweets which lies b/w the given time-span.
 * we can tweet our generated cloud by which we can identify the people we mention the most during our tweets.
+** personal experience **
 
 ***
 ###[VOCUS](http://www.vocus.com/)
