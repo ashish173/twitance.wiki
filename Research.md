@@ -89,7 +89,7 @@ F) [**TWITTERFRIENDS**] (http://twitter-friends.com/)
  it retweet quotient ,follow cost etc.
 
 
-G) **THUMMIT QUICKRATE**(http://quickrate.thummit.com/)
+G) [**THUMMIT QUICKRATE**](http://quickrate.thummit.com/)
 
  based on sentiment analysis
  *topics(actor,country,sports etc)
