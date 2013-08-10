@@ -89,7 +89,7 @@ F) [**TWITTERFRIENDS**] (http://twitter-friends.com/)
  it retweet quotient ,follow cost etc.
 
 
-G) **THUMMIT QUICKRATE**
+G) **THUMMIT QUICKRATE**(http://quickrate.thummit.com/)
 
  based on sentiment analysis
  *topics(actor,country,sports etc)
@@ -107,6 +107,9 @@ H)[**TWEETEFFECT**](http://www.tweeteffect.com/)
      you lost/gain followers
   * It analyze the latest 200 tweets and highlights tweets with your _losing or gaining followers._
 
+
+I)[**GEOTWITTEROUS**](http://ouseful.open.ac.uk/geotwitterous/)
+  * This is a location based service related to Twitter. Just enter a Twitter username and GeoTwitterous will display from where the people that particular person is following are, in a world map.
 ###Links  
 * http://socialmediatoday.com/node/111483
 * [Twitter User API] (https://dev.twitter.com/docs/platform-objects/users)
