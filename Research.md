@@ -37,6 +37,13 @@
 
 ***
 ###[VOCUS](http://www.vocus.com/)
+* This application is quite close to what we are planning to do.
+* They have gender wise and location wise demographics.
+* They are not doing a depth wise analysis of tweets.
+* Not only for twitter.
+* Public beta not out.
+* All this info from blog only.
+
 ***
 ***
 ###Followings are some other twitter analytic tools, everyone has its own way for analysis of tweeter account 
