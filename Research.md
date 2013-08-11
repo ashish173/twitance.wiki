@@ -42,95 +42,73 @@
 * They are not doing a depth wise analysis of tweets.
 * Not only for twitter.
 * Public beta not out.
-* All this info from blog only.
+* All this info from [blog](http://www.vocus.com/blog/new-twitter-analytics-walkthrough/) only.
 
 ***
-***
+
 ###Followings are some other twitter analytic tools, everyone has its own way for analysis of tweeter account 
-  **But our idea is totally different from all of these.**
 
-A) [**TWITALYZER**](http://twitalyzer.com/5/index.asp)
-  1. its checks the rate of tweeting, means it just check the **interval between the tweets**.
-  2. influence score on the basis of **popularity**
-     don't know how they are finding the popularity of the user.
-  3. don't know signal  to noise ratio
+1. [**Twitanalyzer**](http://twitalyzer.com/5/index.asp)
+  1. It checks the rate of tweeting, it just checks the **interval between the tweets**.
+  2. Influence score on the basis of **popularity**.
+  3. Don't know signal to noise ratio.
   4. They are also analyzing the account whether they are **retweeting or passing**.
   5. They are also searching for how many times one is **cited in tweets**.
 
+2. [**Microplaza**] (http://microplaza.com/)
 
-B) [**MICROPLAZA**] (http://microplaza.com/)
-
- * it is just a self/personal miconews agency
- * It is justs the check the user account for the **links and tweets shared** by the user and shared by
-    the people which he/she follows ,in last it aggregates the result and shows them in graphically
+ * It is just a self/personal miconews agency.
+ * It just checks the users account for the **links and tweets shared** by the user and shared by
+   the people which he/she follows ,in last it aggregates the result and shows them in graphically.
 
 
-C) [**TWIST**] (http://twist.flaptor.com/) 
+3. [**Twist**] (http://twist.flaptor.com/) 
 
- * It offers trends on the twitter 
-    on the basis of **keywords and hashtag** (product) mention in the tweets which have been tweeted by  
-    the Twitter users
-
+ * It offers trends on the twitter on the basis of **keywords and hashtag** (product) mention in the tweets
+   which have been tweeted by the Twitter users.
  * It also gives u information about the keywords which were in trend last months/weeks.
-
  * Close enough to **Google Trend**
 
+4. [**Twitturly**] (http://twitturly.com/) 
 
-D) [**TWITTURLY**] (http://twitturly.com/) 
+  * It just keeps track of **popular URLs** on twitter.
+  * It creates a profile based on these links similar to Digg does.
 
-  * It just keep track of **popular URLs** on the twitter
-  * It creates a profile based on these links similar to Digg.
-
-
-E) [**TWEETSTATS**] (http://tweetstats.com/) 
-    1. It shows **aggregate daily total tweets** by day.
-    2. it also shows tweet by hour,by week ,activity on last month of a user.
-    3. shows whom u have replied . 
-    4. it also allows you to see the **popular words** you used in the tweets.
+5. [**Tweetstats**] (http://tweetstats.com/) 
+  * It shows **aggregate daily total tweets** by day.
+  * It also shows tweet by hour,by week ,activity on last month of a user.
+  * Shows whom u have replied . 
+  * It also allows you to see the **popular words** you used in the tweets.
 
 
-F) [**TWITTERFRIENDS**] (http://twitter-friends.com/)
+6. [**Twitterfriends**] (http://twitter-friends.com/)
 
- * focus on the **conversation and information** aspects of two users
+  * Focuses on the **conversation and information** aspects of two users
 
- * two key metrics are 
-   * a) **conversational Quotient(CQ)**
+ * Two key metrics are 
+   * **conversational Quotient(CQ)**
 
-   * b) **link Quotient(LQ)**
+   * **link Quotient(LQ)**
 
-  **CQ measures how many tweets you replied** 
-
-  **LQ measures how many tweets contained links**
+  * CQ measures how many tweets you replied.
+  * LQ measures how many tweets contained links.
  
- on the basis of **LQ** and **CQ** it shows the result.
- it retweet quotient ,follow cost etc.
+ *On the basis of **LQ** and **CQ** it shows the result.
+  It retweet quotient ,follow cost etc.
 
+7. [**Tweeteffect**](http://www.tweeteffect.com/)
 
-G) [**THUMMIT QUICKRATE**](http://quickrate.thummit.com/)
+  * It just shows the tweet timeline with your **gain/lose followers** timeline to determine which tweet  
+     makes. You lost/gain followers
+  * It analyzes the latest 200 tweets and highlights tweets with your _losing or gaining followers._
 
- based on sentiment analysis
- *topics(actor,country,sports etc)
- then combine topics with the twitter conversations.
+8. [**Geotwitterous**](http://ouseful.open.ac.uk/geotwitterous/)
+  * This is a location based service related to Twitter. Just enter a Twitter username and GeoTwitterous 
+    will display from where the people that particular person is following are, in a world map.
 
- then find out the **positive,neutral or negative points on the twitter updates.**
-
-
-
-
-H)[**TWEETEFFECT**](http://www.tweeteffect.com/)
-
-  * It just show the tweet timeline with your **gain/lose followers** timeline to determine which tweet  
-     makes.
-     you lost/gain followers
-  * It analyze the latest 200 tweets and highlights tweets with your _losing or gaining followers._
-
-
-I)[**GEOTWITTEROUS**](http://ouseful.open.ac.uk/geotwitterous/)
-  * This is a location based service related to Twitter. Just enter a Twitter username and GeoTwitterous will display from where the people that particular person is following are, in a world map.
-###Links  
+###Links###  
 * http://socialmediatoday.com/node/111483
 * [Twitter User API] (https://dev.twitter.com/docs/platform-objects/users)
 * best of all [TWITTER API] (https://dev.twitter.com/docs/api/1.1)
 
 **feel free to add links here and also sub sections if required**
-http://www.vocus.com/blog/new-twitter-analytics-walkthrough/
