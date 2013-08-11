@@ -24,7 +24,7 @@
   * Amplification includes the likes,retweets and comments.
   * Network Impact reflects the  the computed influence value of a person's engaged audience.
 
-#####[TweetCloud](http://tweetcloud.icodeforlove.com/)###
+###[TweetCloud](http://tweetcloud.icodeforlove.com/)###
 
 ***
 * tweetcloud is a service use to generate a cloud of  most uses words within your tweets.
@@ -36,7 +36,7 @@
   * in this given link we get this cloud in which we can see easily the word **DUDE** is most used becouse its font size is bigger than other words.
 
 ***
-###[VOCUS](http://www.vocus.com/)
+###[Vocus](http://www.vocus.com/)###
 * This application is quite close to what we are planning to do.
 * They have gender wise and location wise demographics.
 * They are not doing a depth wise analysis of tweets.
@@ -48,45 +48,40 @@
 
 ###Followings are some other twitter analytic tools, everyone has its own way for analysis of tweeter account 
 
-1. [**Twitanalyzer**](http://twitalyzer.com/5/index.asp)
+###[**Twitanalyzer**](http://twitalyzer.com/5/index.asp)###
   1. It checks the rate of tweeting, it just checks the **interval between the tweets**.
   2. Influence score on the basis of **popularity**.
   3. Don't know signal to noise ratio.
   4. They are also analyzing the account whether they are **retweeting or passing**.
   5. They are also searching for how many times one is **cited in tweets**.
 
-2. [**Microplaza**] (http://microplaza.com/)
+###[**Microplaza**] (http://microplaza.com/)###
 
  * It is just a self/personal miconews agency.
  * It just checks the users account for the **links and tweets shared** by the user and shared by
    the people which he/she follows ,in last it aggregates the result and shows them in graphically.
 
 
-3. [**Twist**] (http://twist.flaptor.com/) 
-
+###[**Twist**] (http://twist.flaptor.com/)###
  * It offers trends on the twitter on the basis of **keywords and hashtag** (product) mention in the tweets
    which have been tweeted by the Twitter users.
  * It also gives u information about the keywords which were in trend last months/weeks.
  * Close enough to **Google Trend**
 
-4. [**Twitturly**] (http://twitturly.com/) 
-
+###[**Twitturly**] (http://twitturly.com/)###
   * It just keeps track of **popular URLs** on twitter.
   * It creates a profile based on these links similar to Digg does.
 
-5. [**Tweetstats**] (http://tweetstats.com/) 
+###[**Tweetstats**] (http://tweetstats.com/)###
   * It shows **aggregate daily total tweets** by day.
   * It also shows tweet by hour,by week ,activity on last month of a user.
   * Shows whom u have replied . 
   * It also allows you to see the **popular words** you used in the tweets.
 
-
-6. [**Twitterfriends**] (http://twitter-friends.com/)
-
+###[**Twitterfriends**] (http://twitter-friends.com/)###
   * Focuses on the **conversation and information** aspects of two users
-
- * Two key metrics are 
-   * **conversational Quotient(CQ)**
+  * Two key metrics are 
+    * **conversational Quotient(CQ)**
 
    * **link Quotient(LQ)**
 
@@ -96,13 +91,12 @@
  *On the basis of **LQ** and **CQ** it shows the result.
   It retweet quotient ,follow cost etc.
 
-7. [**Tweeteffect**](http://www.tweeteffect.com/)
-
+###[**Tweeteffect**](http://www.tweeteffect.com/)###
   * It just shows the tweet timeline with your **gain/lose followers** timeline to determine which tweet  
      makes. You lost/gain followers
   * It analyzes the latest 200 tweets and highlights tweets with your _losing or gaining followers._
 
-8. [**Geotwitterous**](http://ouseful.open.ac.uk/geotwitterous/)
+###[**Geotwitterous**](http://ouseful.open.ac.uk/getwitterous/)###
   * This is a location based service related to Twitter. Just enter a Twitter username and GeoTwitterous 
     will display from where the people that particular person is following are, in a world map.
 
