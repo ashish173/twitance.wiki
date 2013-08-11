@@ -19,7 +19,7 @@
 
 **First the main thing how will be tree generated**
 
-   * First we have to find a tweet on the basis of __HASHTAG(#)__  user has specified and user has logged in **/(or)**  we can find the **last couple** of tweets(or **most recent tweet** ) which has been tweeted by the user.	
+   * First we have to find a tweet on the basis of __HASHTAG(#)__  user has specified  **/(or)**  we can find the **last couple** of tweets(or **most recent tweet** ) which has been tweeted by the user.	
 
    * Then we will go to the **accounts** which have **retweeted** the tweet also track down the following information
        
@@ -38,10 +38,10 @@
  2. We will also show **longest** chain among the chains.
 
 **HEAVIEST CHAIN**
- Heaviest chain is that chain which have maximum number of reach to the accounts. Whether they all follow you  or not (means they all are your followers directly or indirectly).
+ is that chain which have maximum number of reach to the accounts. Whether they all follow you  or not (means they all are your followers directly or indirectly).
 
 **LONGEST CHAIN**
- LONGEST chain is that chain which have maximum length or deepest in the growing tree.
+ is that chain which have maximum length or deepest in the growing tree.
 
 
 
@@ -52,4 +52,3 @@ impact of tweet is minimum.**
 ###so that one person can know in which location he/she need to work for raising his product.###
 
  **in same manner we can find the age group also. on which age group your tweet impacted more.**
-
