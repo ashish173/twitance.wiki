@@ -1,4 +1,10 @@
 ###**BASIC IDEA**###
+##WHY THIS##
+* Because people like to know their influence in social media, which will help them plan their strategies in 
+  case of brands and help people to focus more on their.
+ 
+* This would benefit someone who wishes to promote a tweet to a particular audience.
+
 * Twitance is basically a twitter analytics tool that will help users(brands etc.) to get a more in depth
   understanding of their reach through their tweets.
 
