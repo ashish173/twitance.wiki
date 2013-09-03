@@ -1,3 +1,9 @@
+#what now#
+* on the basis of twitter APIs search we will suggest him the best ** mention ** user can do in his tweet and search is related to the topic which will be decided by the user.
+
+* 2nd thing is analytic part in which will show the reach 
+
+
 #Main Idea#
 
 * Whenever we tweet on twitter its always good to have an idea of the impact that tweet had and also the   activity around that tweet so as to better engage with interested audience.
