@@ -1,7 +1,7 @@
 #what now#
 * on the basis of twitter APIs search we will suggest him the best ** mention ** user can do in his tweet and search is related to the topic which will be decided by the user.
 
-* 2nd thing is analytic part in which will show the reach 
+* 2nd thing is analytic part in which we will show the reach 
 
 
 #Main Idea#
