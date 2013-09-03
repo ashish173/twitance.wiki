@@ -19,6 +19,11 @@
 * Doing so its more likely interested people may come
  up with suggestions and Rts eventually wider reach.
 
+##2nd use-case##
+
+* Let's suppose someone wants to survey about the rape-cases in India . And he tweets about it.
+
+* Then on the basis of tweet's impact in India .We can give him the best person who can help him out when he comes to india.
 
 ## twitter mention importance ##
 
@@ -26,8 +31,3 @@
 * Now if you plan to tweet about the movie. Mentioning @iamsrk increases the possibility of that tweet being retweeted by @iamsrk. Thus increasing the reach of your tweet.
 
 * Normally  people don't know who his promoter would be, while tweeting related to a particular topic.
-#2nd use-case#
-
-* Let's suppose someone wants to survey about the rape-cases in India . And he tweets about it.
-
-* Then on the basis of tweet's impact in India .We can give him the best person who can help him out when he comes to india.
