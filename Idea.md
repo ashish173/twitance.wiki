@@ -1,9 +1,10 @@
+#Main Idea#
+
 * Whenever we tweet on twitter its always good to have an idea of the impact that tweet had and also the   activity around that tweet so as to better engage with interested audience.
 
 * Because people like to know their influence in social media, which will help them plan their strategies.
 
 #use-cases#
-
 
 *  Martha tweets about the cooking very frequently. 
 
@@ -25,7 +26,7 @@
 
 * Then on the basis of tweet's impact in India .We can give him the best person who can help him out when he comes to india.
 
-## twitter mention importance ##
+## Mention importance ##
 
 * Very recently chennai express was released and there was a lot of activities around the #chennaiexp and @iamsrk.
 * Now if you plan to tweet about the movie. Mentioning @iamsrk increases the possibility of that tweet being retweeted by @iamsrk. Thus increasing the reach of your tweet.
