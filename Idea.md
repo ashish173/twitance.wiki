@@ -20,7 +20,7 @@
  up with suggestions and Rts eventually wider reach.
 
 
-#impact of promoter#
+## twitter mention importance ##
 
 * Very recently chennai express was released and there was a lot of activities around the #chennaiexp and @iamsrk.
 * Now if you plan to tweet about the movie. Mentioning @iamsrk increases the possibility of that tweet being retweeted by @iamsrk. Thus increasing the reach of your tweet.
