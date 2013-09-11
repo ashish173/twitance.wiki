@@ -4,7 +4,7 @@
 
 * Because people like to know their influence in social media, which will help them plan their strategies.
 
-#use-cases#
+#Use-cases#
 
 *  Martha tweets about the cooking very frequently. 
 
@@ -33,7 +33,7 @@
 
 * Normally  people don't know who his promoter would be, while tweeting related to a particular topic.
 
-## what now ##
+##What now ##
 
 * On the basis of twitter APIs search we will suggest him the best *mention* user can do in his tweet and search is related to the topic which will be decided by the user.
 
