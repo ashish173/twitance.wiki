@@ -34,4 +34,4 @@ But can't solve the problems for which RDBMS(relational database) is **optimized
 
     * Executing two operations transactionally with rollback support.
     * Calculating how many items are left in the inventory
-    * creating records that are guaranteed to be ** unique ** in all given term etc
+    * creating records that are guaranteed to be **unique** in all given term etc
