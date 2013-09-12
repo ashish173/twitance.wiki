@@ -1,4 +1,3 @@
-# Elastic Search #
 
 ## Index ##
     * Its like a virtual namespace that point to all the shards the data lives in these shards.
