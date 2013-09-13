@@ -6,4 +6,4 @@ completely replacing whatever is available at the given URL with a different thi
 
 ## POST ##
 
-POST method should be used when there is need of update the ** resource ** at a URL
+POST method should be used when there is need of update the  **resource** at a URL
