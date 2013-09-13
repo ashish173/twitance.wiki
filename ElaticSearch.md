@@ -1,4 +1,3 @@
-
 ## Index ##
     * Its like a virtual namespace that point to all the shards the data lives in these shards.
     * Shards are nothing but different databases we get after dividing our original database horizontally.
@@ -31,3 +30,10 @@
     * The _search endpoint works with both the GET and POST HTTP methods.  
     *     
 
+## Limitation ##
+Firstly elastic search is made for server based searching. So it can resolve the searching problems
+But can't solve the problems for which RDBMS(relational database) is **optimized**.
+
+    * Executing two operations transactionally with rollback support.
+    * Calculating how many items are left in the inventory
+    * creating records that are guaranteed to be __unique__ in all given term etc
