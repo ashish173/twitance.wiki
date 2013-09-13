@@ -16,6 +16,11 @@
     
     
 ## Searching in Elastic search ##
+    * it has two step:
+        1st is matching all documents that meet the given criteria.
+        2nd is giving every document its own score on the basis of scoring algorithm then sorted by
+        descending score.
+
     * Searching will be done using the usual RESTfull api(web requests)
     * All elasticsearch queries boil down to the task of restricting the result set, scoring, then sorting.
     * The main algorithm governing the scoring of documents is TFIDF (implemented in lucene).
