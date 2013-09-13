@@ -27,5 +27,7 @@
         * The term appears in the document at a greater frequency than other terms within the document.
         * If multiple terms are in the query and the document contains more of the query’s terms than other documents.
         * The field or document had a boost factor specified at index-time or query time.
-
+    * The search API provided by the _search endpoint can be used for both /index as well as /index/type paths.
+    * The _search endpoint works with both the GET and POST HTTP methods.  
+    *     
 
