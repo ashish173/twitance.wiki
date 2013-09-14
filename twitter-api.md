@@ -6,4 +6,4 @@ Twitter search API is only for minimum hitting the twitter servers. They are mad
 
 
 ###Streaming API###
-If we need to made a data mining project or **analytic** project and we need highly **intensive** data from twitter then the best Streaming API are best suited for this purpose.
+If we need to made a **data mining** project or **analytic** project and we need highly **intensive** data from twitter then the best Streaming API are best suited for this purpose.
