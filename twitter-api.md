@@ -12,5 +12,5 @@ If we need to made a **data mining** project or **analytic** project and we need
 
 It does not mean that it deal only with the user timeline,it also do help when we use **Tweet Search**, **user_timeline**,**home_timeline**
 
-A very good explanation about is on the this page:
+A very good explanation about it, is on the this page:
 [working with timeline](https://dev.twitter.com/docs/working-with-timelines)
