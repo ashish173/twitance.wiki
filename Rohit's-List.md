@@ -2,7 +2,13 @@
 
 
 **KEYWORDS FOR CONTENT MARKETING CATEGORIES**
+
+**info----> content strategist**
+
 1.CONTENT MARKETING
+
 2.CONTENT + WEB
+
 3.CONTENT + TECHNOLOGY
-4.
+
+4.sale,market,business,profit,discount,product
