@@ -9,23 +9,23 @@
  * Green Automation
  * Intercoms
 
+***
+ **Digital Design**
 
 ***
- **Internet of Things**
--COSM
+**Digital Marketing**
 
 ***
-**Mobile**
+ **EdTech**
 
 ***
- **Project Management**
+ **Forward Thinking**
 
 ***
- **Robotics**
+ **Gadgets**
 
 ***
- **Security**
-
+ **Gamification**
 ***
- **Social Media**
+**GreenTech**
 ***
