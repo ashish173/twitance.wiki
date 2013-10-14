@@ -13,4 +13,19 @@
 ***
  **Internet of Things**
 -COSM
-, Mobile, Project Management, Robotics, Security, Social Media
+
+***
+**Mobile**
+
+***
+ **Project Management**
+
+***
+ **Robotics**
+
+***
+ **Security**
+
+***
+ **Social Media**
+***
