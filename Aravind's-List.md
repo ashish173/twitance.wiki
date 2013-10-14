@@ -7,6 +7,7 @@
  * domotics
  * Green Automation
  * Intercoms
-* **Internet of Things**
+***
+ **Internet of Things**
 -COSM
 , Mobile, Project Management, Robotics, Security, Social Media
