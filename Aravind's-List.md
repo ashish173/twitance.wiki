@@ -11,15 +11,23 @@
 
 ***
  **Digital Design**
-
-***
-**Digital Marketing**
-
+* Web Design
+* Game Design
+* Mobile App 
+* Dream Weaver
+* Fluid Grid Layouts
 ***
  **EdTech**
+* OpenCourseWare
+* Udacity
+* codeschool
+* codecademy
+* mooc
 
 ***
  **Forward Thinking**
+* future success
+* visionary
 
 ***
  **Gadgets**
