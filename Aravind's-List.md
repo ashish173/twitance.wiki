@@ -14,6 +14,7 @@
 * Web Design
 * Game Design
 * Mobile App 
+* UX
 * Dream Weaver
 * Fluid Grid Layouts
 
