@@ -33,6 +33,9 @@
 
 ***
  **Gadgets**
+* CyanogenMod
+* nexus
+* techngadgets
 * jailbreakstory
 ***
  **Gamification**
