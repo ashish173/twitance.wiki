@@ -34,6 +34,12 @@
 
 ***
  **Gamification**
+* educationallearninggames.com 
+* gamasutra.com
+* gzicherm 
+* yukaichou
+* badgeville 
+* G4C
 ***
 **GreenTech**
 ***
