@@ -27,14 +27,11 @@ CONTENT MARKETING
 
 ***
 
-** User interface **
+**User interface**
 
-1.interface
-
-2.click
-
-3.design
-
+1.interface 
+2.click 
+3.design 
 4.wireframe
 
 5.buttons
