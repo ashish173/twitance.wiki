@@ -29,38 +29,25 @@ CONTENT MARKETING
 
 **User interface**
 
-1.interface 
-
-2.click 
-
-3.design 
-
+1.interface <br>
+2.click <br>
+3.design <br>
 4.wireframe
 <br>
-5.buttons
-
-6.prototyping
-
-7.forms
-
-8.designers
-
-9.ux
-
-10.ui
-
-11.menus
-
-12.navigation
-
-13.visual
-
-15.window
-
-16.hover
-17.labels
-18.checkboxes
-19. graphics
-20 color
+5.buttons <br>
+6.prototyping <br>
+7.forms <br>
+8.designers <br>
+9.ux <br>
+10.ui <br>
+11.menus <br>
+12.navigation <br>
+13.visual <br>
+15.window <br>
+16.hover <br>
+17.labels <br>
+18.checkboxes <br>
+19. graphics <br>
+20 color <br>
 21. align
 22 user-friendly 
