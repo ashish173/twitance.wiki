@@ -28,20 +28,35 @@ CONTENT MARKETING
 ***
 
 ** User interface **
+
 1.interface
+
 2.click
+
 3.design
+
 4.wireframe
+
 5.buttons
+
 6.prototyping
+
 7.forms
+
 8.designers
+
 9.ux
+
 10.ui
+
 11.menus
+
 12.navigation
+
 13.visual
+
 15.window
+
 16.hover
 17.labels
 18.checkboxes
