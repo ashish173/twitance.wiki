@@ -1,7 +1,7 @@
-***Social Networking, Software Development, Tech Muse, UI, Virtual Reality,Content Marketing**
+**Social Networking, Software Development, Tech Muse, UI, Virtual Reality,Content Marketing**
 
 
-*CONTENT MARKETING
+CONTENT MARKETING
 ***
 **
 
