@@ -49,5 +49,5 @@ CONTENT MARKETING
 18.checkboxes <br>
 19. graphics <br>
 20 color <br>
-21. align
+21. align <br>
 22 user-friendly 
