@@ -3,7 +3,6 @@
 
 CONTENT MARKETING
 ***
-**
 
 **info----> content strategist**
 
@@ -26,3 +25,27 @@ CONTENT MARKETING
 3. AR
 4. virtual environment 
 
+***
+
+** User interface **
+1.interface
+2.click
+3.design
+4.wireframe
+5.buttons
+6.prototyping
+7.forms
+8.designers
+9.ux
+10.ui
+11.menus
+12.navigation
+13.visual
+15.window
+16.hover
+17.labels
+18.checkboxes
+19. graphics
+20 color
+21. align
+22 user-friendly 
