@@ -1,4 +1,4 @@
-**Social Networking, Software Development, Tech Muse, UI, Virtual Reality,Content Marketing**
+1. **Social Networking, Software Development, Tech Muse, UI, Virtual Reality,Content Marketing**
 
 
 CONTENT MARKETING
@@ -56,7 +56,7 @@ CONTENT MARKETING
 
 **SOCIAL NETWORKING**
 
-1. social  2. Networking<br>
-
+1. social 
+2. Networking
 
 
