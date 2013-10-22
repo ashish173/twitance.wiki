@@ -31,5 +31,5 @@
 **CLOUD COMPUTING**
 * saas
 * enterprise software
-*enterprise application
+* enterprise application
 * mostly big data things
