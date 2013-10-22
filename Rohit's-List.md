@@ -6,15 +6,15 @@ CONTENT MARKETING
 
 **info----> content strategist**
 
-1.CONTENT MARKETING
+1. content marketing
 
-2.CONTENT + WEB
+2. content + web
 
-3.CONTENT + TECHNOLOGY
+3. content + technology
 
-4.INTERNET MARKETING
+4. internet marketing
 
-5.sale,market,business,profit,discount,product
+5. sale,market,business,profit,discount,product
 
 ***
 
