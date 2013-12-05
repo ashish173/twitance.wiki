@@ -33,10 +33,15 @@
 
 * Normally  people don't know who his promoter would be, while tweeting related to a particular topic.
 
+## Twitance Score ##
+ * Its basically the measure of the tendency of a person to engage(RT, Reply) with a tweet he has been mentioned in.
+
 ##What now ##
 
 * On the basis of twitter APIs search we will suggest him the best *mention* user can do in his tweet and search is related to the topic which will be decided by the user.
 
 * Second thing is analytic part in which we will show the reach 
 
+## The Problem of spamming ##
 
+* If a person is annoyed by frequent mentions and does not take interest in it or engage with many mentions his Twitance score(tendency to engage) is likely to go down and he will go down in the list thus preventing further mentions.
