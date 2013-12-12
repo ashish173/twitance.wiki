@@ -111,4 +111,8 @@
 * [40+ list of Machine Learning API] (http://blog.mashape.com/post/48074869493/list-of-40-machine-learning-apis)
 * [DuckDuckGo] (https://www.mashape.com/duckduckgo/duckduckgo-zero-click-info#!endpoint-Zero-Click-Info)
 * [Query classification] (https://www.mashape.com/tdguest/query-classification#!documentation)
+* [Idilia Sense Analytics] (http://www.idilia.com/developer/)
+* [Peer Reach] (https://www.mashape.com/peerreach/peerreach#!documentation)
+* [Tweet Sentiments] (https://www.mashape.com/intridea/tweetsentiments#!documentation)
+
 **feel free to add links here and also sub sections if required**
