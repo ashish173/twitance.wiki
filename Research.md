@@ -101,7 +101,7 @@
   * This is a location based service related to Twitter. Just enter a Twitter username and GeoTwitterous 
     will display from where the people that particular person is following are, in a world map.
 
-###Links###  
+###Links
 * http://socialmediatoday.com/node/111483
 * [Twitter User API] (https://dev.twitter.com/docs/platform-objects/users)
 * best of all [TWITTER API] (https://dev.twitter.com/docs/api/1.1)
@@ -110,5 +110,5 @@
 ## Links of Useful Machine Learning Apis
 * [40+ list of Machine Learning API] (http://blog.mashape.com/post/48074869493/list-of-40-machine-learning-apis)
 * [DuckDuckGo] (https://www.mashape.com/duckduckgo/duckduckgo-zero-click-info#!endpoint-Zero-Click-Info)
-
+*[Query classification] (https://www.mashape.com/tdguest/query-classification#!documentation)
 **feel free to add links here and also sub sections if required**
