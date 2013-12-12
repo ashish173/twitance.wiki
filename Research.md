@@ -106,4 +106,9 @@
 * [Twitter User API] (https://dev.twitter.com/docs/platform-objects/users)
 * best of all [TWITTER API] (https://dev.twitter.com/docs/api/1.1)
 
+
+## Links of Useful Machine Learning Apis
+* [40+ list of Machine Learning API] (http://blog.mashape.com/post/48074869493/list-of-40-machine-learning-apis)
+* [DuckDuckGo] (https://www.mashape.com/duckduckgo/duckduckgo-zero-click-info#!endpoint-Zero-Click-Info)
+
 **feel free to add links here and also sub sections if required**
