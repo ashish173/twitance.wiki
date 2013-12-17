@@ -20,7 +20,7 @@ I simply create a twitter(index)-> twitter(type):
 **case 1:(when tweet field is analyzed with snowball analyzer)**
 
 Applying facets query on tweet field
-construction of query -> 1. facet_name
+construction of query -> 1. facet_name then type of facet(to be applied) and lastly decribe fields on which it is applied
 
 `{
 "facets": {
