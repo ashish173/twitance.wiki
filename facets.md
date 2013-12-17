@@ -1,5 +1,6 @@
-** Facets: ** basically categorize sentence on the basis of count word
-**return ** : the count of word
+**Facets:** basically categorize sentence on the basis of count word
+
+**return** : the count of word
 
 
 {
