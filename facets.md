@@ -5,7 +5,9 @@
 **when we apply facets on particular field we should not analyze that field , because as we want to get the aggregate reslut**
 
 I simply create a twitter(index)-> twitter(type):
-creation:
+
+**creation** :
+
 `{
 "mappings": {
 "hacker": {
@@ -14,9 +16,11 @@ creation:
 "hobbies": {"type": "string", "analyzer": "snowball"}}}}}`
 
 
+**now insert some tweets**
+
+Applying facets query on tweet field
 {
 "facets": {
 "tweet": {
-"terms": {"field": "tweet"},
-"size": 10}}}
+"terms": {"field": "tweet"}}}
 
