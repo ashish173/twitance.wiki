@@ -9,9 +9,9 @@ I simply create a twitter(index)-> twitter(type):
 **creation** :
 
 `{
-"mappings": {
-"hacker": {
-"properties": {
+"mappings": { 
+"hacker": { 
+"properties": { 
 "handle": {"type": "string"},
 "hobbies": {"type": "string", "analyzer": "snowball"}}}}}`
 
@@ -20,7 +20,8 @@ I simply create a twitter(index)-> twitter(type):
 **case 1:(when tweet field is analyzed with snowball analyzer)**
 
 Applying facets query on tweet field
-construction of query 1. facet_name
+construction of query -> 1. facet_name
+
 `{
 "facets": {
 "facet_name": {
