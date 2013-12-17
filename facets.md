@@ -18,7 +18,9 @@ I simply create a twitter(index)-> twitter(type):
 
 **now insert some tweets**
 **case 1:(when tweet field is analyzed with snowball analyzer)**
+
 Applying facets query on tweet field
+
 `{
 "facets": {
 "tweet": {
