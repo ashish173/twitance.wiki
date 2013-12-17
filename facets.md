@@ -6,12 +6,12 @@
 
 I simply create a twitter(index)-> twitter(type):
 creation:
-{
+`{
 "mappings": {
-"twitter": {
+"hacker": {
 "properties": {
 "handle": {"type": "string"},
-"tweet": {"type": "string", "analyzer": "snowball"}}}}}
+"hobbies": {"type": "string", "analyzer": "snowball"}}}}}`
 
 
 {
