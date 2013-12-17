@@ -20,9 +20,9 @@ I simply create a twitter(index)-> twitter(type):
 **case 1:(when tweet field is analyzed with snowball analyzer)**
 
 Applying facets query on tweet field
-
+construction of query 1. facet_name
 `{
 "facets": {
-"tweet": {
+"facet_name": {
 "terms": {"field": "tweet"}}}`
 
