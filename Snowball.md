@@ -2,6 +2,11 @@
 Snowball analyzer uses standard tokenizer with standard filter, lowercase filter, stop filter, and snowball filter. 
 * Stopwords under snowball include http://snowball.tartarus.org/algorithms/english/stop.txt
 * Under stop words setting....remove_trailer should be put to false in order to not ignore the last term of a search if it is a stop word. This is very useful for the completion suggester as a query like green a can be extended to green apple even though you remove stop words in general. Defaults to true.
+* Snowball conversions     
+ * SSES		->		 SS
+ * IES		->		 I
+ * SS		->		 SS
+ * S		->		
 
 **Facets:** basically categorize sentence on the basis of count word
 
