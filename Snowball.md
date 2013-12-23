@@ -1,3 +1,7 @@
+**Snowball:**
+Snowball analyzer uses standard tokenizer with standard filter, lowercase filter, stop filter, and snowball filter.
+*Stopwords under snowball include http://snowball.tartarus.org/algorithms/english/stop.txt
+
 **Facets:** basically categorize sentence on the basis of count word
 
 **return** : the count of word
