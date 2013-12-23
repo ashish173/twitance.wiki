@@ -1,12 +1,12 @@
 **Snowball:**
-Snowball analyzer uses standard tokenizer with standard filter, lowercase filter, stop filter, and snowball filter.
-*Stopwords under snowball include http://snowball.tartarus.org/algorithms/english/stop.txt
+Snowball analyzer uses standard tokenizer with standard filter, lowercase filter, stop filter, and snowball filter. 
+Stopwords under snowball include http://snowball.tartarus.org/algorithms/english/stop.txt
 
 **Facets:** basically categorize sentence on the basis of count word
 
 **return** : the count of word
 
-**when we apply facets on particular field we should not analyze that field , because as we want to get the aggregate reslut**
+**when we apply facets on particular field we should not analyze that field , because as we want to get the aggregate result**
 
 I simply create a twitter(index)-> twitter(type):
 
@@ -24,7 +24,7 @@ I simply create a twitter(index)-> twitter(type):
 **case 1:(when tweet field is analyzed with snowball analyzer)**
 
 Applying facets query on tweet field
-construction of query -> 1. facet_name then type of facet(to be applied) and lastly decribe fields on which it is applied
+construction of query -> 1. facet_name then type of facet(to be applied) and lastly describe fields on which it is applied
 
 `{
 "facets": {
