@@ -56,15 +56,16 @@ construction of query -> 1. facet_name then type of facet(to be applied) and las
                     "tokenizer": "snowball",
                     "language" : "English",
                     "stopwords" : ["you", "me", "t.co", 
-                    "http", "rt", "and", "have"]
-                   
-                }
-                
-            }
-            
+                    "http", "rt", "and", "have"]}}
         }
     }
-}'
+}`
+
+4. now put /index/_open
+
+Now enjoy,
+If using type = custom and analyzer = snowball, you will get a lots of weird errors and exceptions
+Enjoy
 
 
 
