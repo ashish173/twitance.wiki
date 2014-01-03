@@ -38,3 +38,35 @@ construction of query -> 1. facet_name then type of facet(to be applied) and las
 "facet_name": {
 "terms": {"field": "tweet"}}}`
 
+
+**changing the analyzer**
+1. Never use **snowball** analyzer with __type__ = "custom"
+
+2 before changing the settings use close the current index first
+**post /index/_close
+
+3 then put /index/_settings
+
+`{
+    "index": {
+        "analysis": {
+            "analyzer": {
+                "rohit_analyzer": {
+                    "type": "snowball",
+                    "tokenizer": "snowball",
+                    "language" : "English",
+                    "stopwords" : ["you", "me", "t.co", 
+                    "http", "rt", "and", "have"]
+                   
+                }
+                
+            }
+            
+        }
+    }
+}'
+
+
+
+
+
