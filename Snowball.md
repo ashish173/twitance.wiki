@@ -46,7 +46,6 @@ construction of query -> 1. facet_name then type of facet(to be applied) and las
 **post /index/_close
 
 3 then put /index/_settings
-
 `{
     "index": {
         "analysis": {
@@ -61,8 +60,9 @@ construction of query -> 1. facet_name then type of facet(to be applied) and las
     }
 }`
 
-
 4. now put /index/_open
+
+
 Now enjoy,
 If using type = custom and analyzer = snowball, you will get a lots of weird errors and exceptions
 Enjoy
