@@ -1,0 +1,1 @@
+I will be relating the relevant tags of a particular search to its relevant Users.Testing with the expectations that the Users being shown are the ones who have greater influence on the twitter people regarding that search.
