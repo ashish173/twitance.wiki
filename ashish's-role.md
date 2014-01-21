@@ -5,7 +5,10 @@
 * For search term "milky way" such words can "porn", anything that has no relation with the milky way "chocolate", or "astronomical galaxy"
 * The purpose of using advanced search is to offer better suggestions to the user if we get bad results by counting the number of words in the tweets.
 * Aim in this is to give users the tags which they feel are related or not related to key search results.
-* We have to come up with tags that are relevant to the user so that users are able to decide .
+* We have to come up with tags that are relevant to the user so that users are able to decide.
+
+### How to do it? ###
+* We'll have a seed list which will be words that are related to the 
 
 ## Profile management ##
 * Profile management is basically storing the refined search results once the user has clicked and is satisfied with the search results.
