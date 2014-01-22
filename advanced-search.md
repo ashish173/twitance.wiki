@@ -16,4 +16,13 @@ Detailed description
 * Tweets containing such words will not appear in search results.
 * we can add as many words we want.
 * Eg. For shahrukh khan -deepika -Big-B, we did not get results containing deepika and Big-B
-* 
+
+
+#### Sentiment based ####
+* When we search on twitter we get results containing both the positive sentiments and negative sentiments.
+* Users can specify what sentiments they are expecting in the tweets.
+* This is mostly the case with politics and in case of famous personalities.
+* Results for "Narendra Modi" have both emotions so a supporter may want to search for positive sentiments while opposition will want to check out the negative sentiments results.
+
+#### By Time ####
+* It's very useful in searching when we are only interested in results in time frame not older than say yesterday. 
