@@ -26,3 +26,11 @@ Detailed description
 
 #### By Time ####
 * It's very useful in searching when we are only interested in results in time frame not older than say yesterday. 
+
+
+## Building the URL for advanced queries ##
+
+
+### Url Encoding ###
+* Url has to be encoded before sending the query result to twitter.
+* 
