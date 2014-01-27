@@ -27,6 +27,12 @@ Detailed description
 #### By Time ####
 * It's very useful in searching when we are only interested in results in time frame not older than say yesterday. 
 
+#### Some handy ways to refine search in twitter ####
+* suffix the search term with -RT to get the results which do not contain retweets.
+* If you want to see only those tweets that have links suffix it with  "filter:links".
+* Tweets from a certain users suffix the search term with "from:username".
+* We can also search for sentiment categorized tweets by adding suffix as :(, :), ? for negative, positive and question.
+* 
 
 ## Building the URL for advanced queries ##
 
