@@ -40,3 +40,24 @@ Detailed description
 ### Url Encoding ###
 * Url has to be encoded before sending the query result to twitter.
 * 
+
+### Where i could use Advanced Search ###
+I got to know that stack exchange has released their android app, and since they have a twitter account i wanted to retweet that tweet which notified about the app release.
+
+I went to thier stack exchange twitter account but could not find the tweet manually.
+I then tried advanced search on twitter website.
+
+First try : Query : stack exchange android app.
+Result : The results were not satisfactory but still i was able to get a tweet which was talking about andriod app for stack exchange.
+I Retweeted [this](https://twitter.com/MigoKed/status/428482839794167808) tweet.
+
+But i specifically wanted the tweet which was sent out from the official stack exchange account so tried a stunt, I added the from:stackexchange as suffix to the query term.
+Query : stack exchange android app from:stackexchange
+
+After this i got exactly the result i wanted. A single tweet from stackexchage account.. Yaay!!!
+I retweeted the [tweet](https://twitter.com/StackExchange/status/427885254071025664).
+
+After that i treid one more stunt which was not required. I prefixed the previous search query with filter:nolinks
+Result : null set.
+
+It happened because the original tweet from stackexchange did contain a link.
