@@ -60,4 +60,6 @@ I retweeted the [tweet](https://twitter.com/StackExchange/status/427885254071025
 After that i treid one more stunt which was not required. I prefixed the previous search query with filter:nolinks
 Result : null set.
 
-It happened because the original tweet from stackexchange did contain a link.
+This happened because the original tweet from stackexchange did contain a link.
+
+Here is a final Query link to twitter[ Query](https://twitter.com/search?src=typd&q=stack%20exchange%20android%20app%20from%3Astackexchange%20filter%3Alinks)
