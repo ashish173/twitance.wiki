@@ -41,7 +41,7 @@ Detailed description
 * Url has to be encoded before sending the query result to twitter.
 * 
 
-### Where i could use Advanced Search ###
+### Where i used Advanced Search ###
 I got to know that stack exchange has released their android app, and since they have a twitter account i wanted to retweet that tweet which notified about the app release.
 
 I went to thier stack exchange twitter account but could not find the tweet manually.
