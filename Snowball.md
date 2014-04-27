@@ -63,12 +63,15 @@ construction of query -> 1. facet_name then type of facet(to be applied) and las
 4. now put /index/_open
 
 `
-{"query": {"multi_match": {"query":"ruby","fields":["tweet"
+{
+  "query":  
+    {"multi_match": 
+      {"query":"ruby","fields":["tweet"
 ,"description","name"]}},"size": 100,
- "facets": {
-   "genre": {
-     "terms": {"fields": ["tweet", "description,name"]}
-     }}}
+     "facets": {
+       "genre": {
+         "terms": {"fields": ["tweet", "description,name"]}
+       }}}
 
 `
 Now enjoy,
